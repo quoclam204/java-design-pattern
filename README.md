@@ -18,6 +18,13 @@ Toàn bộ kết quả và lịch sử được lưu vào **SQLite**.
 
 ---
 
+## 📸 Giao diện chương trình
+
+<img width="966" height="592" alt="Screenshot 2025-10-23 022853" src="https://github.com/user-attachments/assets/6d07ec37-34f6-41aa-8fb5-1355a18426fe" />
+
+---
+
+
 ## 🧠 Mẫu thiết kế áp dụng
 
 | Mẫu | Mục đích | Gói sử dụng |
